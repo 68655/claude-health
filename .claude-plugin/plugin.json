@@ -1,0 +1,12 @@
+{
+  "name": "session-health",
+  "version": "0.1.0",
+  "description": "Bars for context, the 5-hour limit and the week by the message box, alarms before they run out, and a handoff for a new chat. macOS only. No model calls.",
+  "author": {
+    "name": "Claude Health contributors"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "homepage": "https://github.com/68655/claude-health",
+  "repository": "https://github.com/68655/claude-health"
+}

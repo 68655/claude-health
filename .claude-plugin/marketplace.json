@@ -1,0 +1,14 @@
+{
+  "name": "health-mods",
+  "description": "Claude Health: usage bars, alarms and a handoff for Claude Code",
+  "owner": {
+    "name": "Claude Health contributors"
+  },
+  "plugins": [
+    {
+      "name": "session-health",
+      "source": "./",
+      "description": "Usage bars, alarms and a handoff for Claude Code"
+    }
+  ]
+}
